@@ -1,6 +1,6 @@
 ---
-name: storycraft
-description: Use when writing or reviewing knowledge-video or reel scripts, YouTube titles/descriptions, 拆書/拆經典/歷史敘事 content in Chinese/Cantonese, or when a draft reads as a flat summary or caption list instead of a story. Also use before approving any script for The Dynastic Cycle reels.
+name: storycraft-zh
+description: Use when writing or reviewing knowledge-video, podcast or reel scripts, YouTube titles/descriptions, 拆書/拆經典/歷史敘事 content in Chinese/Cantonese, or when a draft reads as a flat summary or caption list instead of a story.
 ---
 
 # Storycraft — 知識拆解片敘事工藝
@@ -18,7 +18,7 @@ description: Use when writing or reviewing knowledge-video or reel scripts, YouT
 Title 公式:**〔禁忌/最高級標籤〕+〔極端數字〕+〔具名權威錨〕+〔顛覆宣言〕+〔利益承諾〕+〔片種標籤〕**
 (例:千古第一陽謀/被禁2000年/史丹福廿年研究/「改變根本唔需要自律」)
 - **互補鐵律**:description 唔准重複 title 用字或賣點。Description 負責:場景化反差(「你以為⋯」句式住喺度,唔住片內)、預告一個 title 冇提嘅具體證據或比喻、genre framing(「政治驚悚劇」)、片外 CTA。
-- **兌現護欄**:包裝層每個 claim 必須指到片內一個兌現點先准出街。借權威/借名人嘅鉤(「哈佛推崇」「XX創辦人都在用」)係最高危爛尾位——研究對象 3 單事故全係呢款。
+- **兌現護欄**:包裝層每個 claim 必須指到片內一個兌現點先准出街。借權威/借名人嘅鉤(「哈佛推崇」「XX創辦人都在用」)係最高危爛尾位。
 
 ## 結構家族(揀定先寫 beat map)
 | 家族 | 高潮擺位 | 適用 |
@@ -32,7 +32,7 @@ Title 公式:**〔禁忌/最高級標籤〕+〔極端數字〕+〔具名權威�
 ## 開場 90 秒
 - 三型任揀:反常識宣言/場景/連環反問。30–75 秒內必有一次功能性翻轉(「條件更好嗰個反而輸咗」都算)。
 - **Loop-stacking**:開 3–5 條 loop,一條都唔好即刻還;title 主鉤故意最遲還(還得太快冇拉力)。
-- 反面教材:系列銜接+人物生平開場=零 hook(corpus 唯一一單,views 冇跌全靠題材夾)。
+- 反面教材:系列銜接+人物生平開場=零 hook。
 
 ## 逐段引擎:抽象→具體(唯一貨幣)
 **概念冇具體化=未講。**三種貨幣,每個概念至少揀一:
@@ -40,7 +40,7 @@ Title 公式:**〔禁忌/最高級標籤〕+〔極端數字〕+〔具名權威�
 2. 可跟蹤數字(十縣→分四縣→再分一縣,睇住佢縮)
 3. 具名人物一句對白(劉備跌筷子:「頭先個雷都幾勁喎」)
 古題材加**古今雙演繹**:每招=歷史故事+現代場景 pair(王翦↔新任主管)。
-證據疊加:三層權威(個人→機構研究→硬科學)、正反對照 pair(Kodak↔軟木業)、在地化集體記憶錨點(雷曼/97)。
+證據疊加:三層權威(個人→機構研究→硬科學)、正反對照 pair(Kodak↔軟木業)、在地化集體記憶錨點。
 
 ## Loop 記帳(寫完稿必做)
 逐條 loop 記:開邊度→還邊度。開咗唔還=爛尾,title claim 爛尾=事故。留去下集嘅 loop 要明寫下集內容(「下集:反應篇,點樣一句話套出真話」),唔准空喊「下集見」。現成互動鉤唔好嘥——結尾開放問題就外判俾留言區。
@@ -48,13 +48,16 @@ Title 公式:**〔禁忌/最高級標籤〕+〔極端數字〕+〔具名權威�
 ## 語言層
 - Register 切換做權威裝置:市井口語敘述 ⇄ 引原文/術語時轉書面文言腔,對比即係「引用感」。
 - 情緒詞公式:暴力動詞+抽象受害體(「肢解天下諸侯」「語言謀殺」)。路標句族:「呢個就係⋯」「而呢度正就係⋯」「大家試下諗一個現代場景」。
-- 護欄:①戲劇化對白同史料/研究原文要區隔標明;②因果可以簡化、唔可以失真(單一歸因係研究對象最常見弱位);③排他性斷言(「唔係陰謀,係設計邏輯」)慎用,咪同自己嘅謙卑收尾打架;④反方觀點至少一句,單向論證係可信度漏洞。
+- 護欄:①戲劇化對白同史料/研究原文要區隔標明;②因果可以簡化、唔可以失真;③排他性斷言(「唔係陰謀,係設計邏輯」)慎用,咪同自己嘅謙卑收尾打架;④反方觀點至少一句,單向論證係可信度漏洞。
 
-## Reels 對接章(The Dynastic Cycle 專用)
+## 短片(Reels)對接章
 - 60–90s=**單翻轉單位**:開場 loop-stack(≤2 條)→ 一次揭底 → 一個具體化裝置 → CTA。長片嘅分期兌現喺 reel 入面只做一期。
 - 結構家族只用懸念遞增;戲眼 3 秒內立到(畫面+名)。
-- **CTA mandatory**(Nike 鐵律,同研究對象嘅零 CTA 政策相反——嗰個係佢哋嘅選擇,唔係我哋嘅):包裝用利他框架(「share 俾嗰個成日俾人套話嘅朋友」)或具體下集懸念,唔用赤裸「訂閱啦」。
-- 本章補充、唔取代 history-reels 嘅 CLAUDE.md 鐵律同 STYLE.md §8(六故事規則照行;script 過 Nike 審批先准生產)。
+- CTA 建議 mandatory:利他包裝(「share 俾嗰個成日俾人套話嘅朋友」)或具體下集懸念,唔用赤裸「訂閱啦」。
+- 本章補充、唔取代你品牌自己嘅風格鐵律;有衝突以品牌規範為準。
 
 ## 快速自查(交稿前)
 ☐ 翻轉句一句寫得出 ☐ title 六件套齊/description 零重複 ☐ 每個包裝 claim 有片內兌現點 ☐ 開場 90s 有 3–5 條 loop+一次翻轉 ☐ 每個概念有貨幣 ☐ 最長 beat=承諾兌現位 ☐ 結尾 6–10% 有爆位+戲眼弧線收咗 ☐ loop 帳清零(或明寫下集) ☐ 意象線首尾扣 ☐ 拎得走嘅嘢
+
+## 出成品
+稿 → 聲:用配套 `cantonese-vo` skill(TTS 分段合成 → mp3,連可重用工具)。

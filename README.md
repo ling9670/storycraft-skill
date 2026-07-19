@@ -1,57 +1,38 @@
-# storycraft — 知識拆解片敘事工藝 skill
+# 敘事工藝 storycraft — 由白紙到成品嘅知識片生產線(繁中版)
 
-A Claude Code skill that turns flat "summary-style" scripts into stories people
-actually finish. For knowledge videos, podcasts, and reels — 拆書、拆經典、歷史敘事 —
-in Chinese/Cantonese.
+一套 Claude Code skills,將「平鋪 summary 式」嘅稿變成人哋真係會聽晒嘅故事,
+再直接出埋配音成品。覆蓋知識片、podcast、reels——拆書・拆經典・歷史敘事,
+中文/廣東話內容。English version: 見 [storycraft](https://github.com/ling9670/storycraft)。
 
-## What it is
+## 包含兩個 skill
 
-A compact, rule-based narrative playbook that Claude applies whenever you write or
-review a script, a YouTube title/description, or a reel. It treats every piece of
-content as one promise — "your current understanding is about to be flipped" — and
-engineers the whole script around delivering that flip in stages.
+| Skill | 做咩 |
+|---|---|
+| `storycraft-zh/` | 敘事工藝:寫稿+審稿規則(翻轉承諾、title 公式、結構家族、loop 記帳、抽象→具體) |
+| `cantonese-vo/` | 廣東話配音生產線:稿→TTS 分段合成→mp3(連可重用工具 `synth_vo.py`) |
 
-## What it focuses on
+## 由白紙到成品(四步)
 
-- **起稿前四問** — the four questions that must be answerable before writing a
-  single line: the flip sentence, the human anchor (戲眼), the running metaphor,
-  and the takeaway.
-- **Packaging** — a six-part title formula, plus a strict title/description
-  complementarity rule (no repeated wording, every claim must be redeemable
-  in-script).
-- **Structure** — three structure families (懸念遞增 / thesis-first / listicle)
-  with explicit climax placement, longest-beat budgeting, and a mandatory
-  ending payoff in the final 6–10%.
-- **Concreteness** — every abstract concept must be paid for in one of three
-  currencies: an everyday-object metaphor, a trackable number, or a named
-  person's line of dialogue. 古題材 gets 古今雙演繹 (historical case + modern
-  scene, in pairs).
-- **Retention** — open-loop bookkeeping: every hook opened is logged and repaid
-  (or explicitly carried to the next episode). No dead loops, no unredeemed
-  authority claims.
-- **Integrity guardrails** — dramatized dialogue must be labeled, causes must not
-  be oversimplified into distortion, and at least one counter-view is required.
+1. **寫稿** — invoke `storycraft-zh`:起稿前四問 → 包裝層 → beat map → 全稿
+2. **審稿** — 同一個 skill 嘅快速自查:loop 帳清零、高潮位、具體化貨幣、結尾爆位
+3. **揀聲** — invoke `cantonese-vo`:三把 zh-HK 聲出樣版,聲+語速一次定案
+4. **合成** — `synth_vo.py` 一條命令:分段 TTS → ffmpeg 串合 → 驗時長 → 成品 mp3
 
-## What you get
-
-- Scripts that read as **stories, not caption lists** — with a hook in the first
-  90 seconds, a properly placed reveal, and an ending that lands instead of
-  trailing off.
-- Titles and descriptions that **pull clicks without over-promising** — every
-  packaging claim maps to a moment in the script.
-- A **repeatable review checklist**: paste in any draft and Claude audits it
-  against the same rules (loop accounting, climax position, concreteness,
-  ending payoff) with specific fixes.
-- Audio-ready output: the same rules apply cleanly to podcast VO scripts
-  (聽覺-only phrasing, register switching between colloquial narration and
-  formal quotation).
+一條 20 分鐘廣東話 podcast(約 5000–6000 字),全程免費 TTS,由稿到 mp3 半個鐘內搞掂。
 
 ## Install
 
 ```bash
 git clone https://github.com/ling9670/storycraft-skill
-ln -s "$(pwd)/storycraft-skill" ~/.claude/skills/storycraft
+cd storycraft-skill
+ln -s "$(pwd)/storycraft-zh" ~/.claude/skills/storycraft-zh
+ln -s "$(pwd)/cantonese-vo"  ~/.claude/skills/cantonese-vo
 ```
 
-Claude Code picks it up automatically as the `storycraft` skill; trigger
-conditions are in the SKILL.md frontmatter.
+Claude Code 會自動識別;觸發條件喺各自 SKILL.md 嘅 frontmatter。
+
+## 質感上限(誠實申報)
+
+配音用 edge-tts(免費 Microsoft neural voices)= **新聞朗讀級**:流暢自然,
+但語氣平均、冇戲劇起伏。要真說書式情緒演繹,升級路線係 ElevenLabs v3(付費)。
+敘事規則本身唔受此限——稿嘅質素同聲嘅質素係兩件事。
