@@ -23,8 +23,8 @@
 ## Install
 
 ```bash
-git clone https://github.com/ling9670/storycraft-skill
-cd storycraft-skill
+git clone https://github.com/ling9670/storycraft-zh
+cd storycraft-zh
 ln -s "$(pwd)/storycraft-zh" ~/.claude/skills/storycraft-zh
 ln -s "$(pwd)/cantonese-vo"  ~/.claude/skills/cantonese-vo
 ```
